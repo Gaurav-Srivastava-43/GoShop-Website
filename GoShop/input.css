@@ -1,0 +1,19 @@
+@import "tailwindcss";
+.item-container-styles{
+    @apply p-2 m-2 h-40 min-h-fit min-w-fit flex flex-col gap-1 bg-[#685aff]/50 shadow-2xl hover:scale-105 duration-100 ;
+}
+.cart-btn-styles{
+    @apply p-1 text-[1rem] text-amber-50 font-bold bg-linear-to-r from-[#FF5B5B] to-[#685aff] shadow-2xl rounded-full cursor-pointer hover:bg-[#ff7676] ;
+}
+.delete-btn-styles{
+    @apply p-1 text-[1rem] text-amber-50 font-bold bg-linear-to-l from-[#FF5B5B] to-[#685aff] shadow-2xl rounded-full cursor-pointer hover:bg-[#ff7676] ;
+}
+/* .add-to-cart-btn:before{
+    @apply content-[''] bg-amber-50 h-25 w-5 absolute shadow-[0_0_10px_#fff] opacity-50 duration-700;
+    top:-60px;
+    transform: rotate(-20deg) translateX(-170px);
+    overflow: clip;
+}
+.add-to-cart-btn:hover:before{
+    transform: rotate(-20deg) translate(250px,70px);
+} */

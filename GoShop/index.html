@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GO SHOP</title>
+    <link rel="stylesheet" href="output.css">
+    <script src="homeScript.js"></script>
+</head>
+<body class="h-fit font-[lucida-console] flex flex-col items-center bg-[#f0ffc3] text-amber-50">
+    <div class="p-2 h-15 w-full fixed flex gap-4 justify-end bg-white/50">
+        <button id="login-btn" class="p-2 text-xl text-amber-50 font-bold bg-[#FF5B5B] shadow-2xl rounded-full hover:bg-[#ff7676]">Login As Seller</button>
+        <a href="cart.html" id="cart-btn" class="p-2 text-xl text-amber-50 font-bold bg-[#FF5B5B] shadow-2xl rounded-full hover:bg-[#ff7676]">Your Cart</a>
+    </div>
+    <div id="main-container" class="my-18 p-3 w-9/12 shadow-2xl rounded-2xl bg-[#9ccfff]">
+        <div id="search-container" class="p-3 flex gap-1">
+            <input type="search" id="search-string" class="p-3 w-full rounded-full text-[1rem] bg-[#d6f47c] text-[#FF5B5B]" placeholder="Enter product name">
+            <input type="submit" id="search-btn" class="p-3 text-[1rem] text-amber-50 font-bold bg-[#FF5B5B] shadow-2xl rounded-full hover:bg-[#ff7676]" value="SEARCH">
+        </div>
+        <div id="products-container" class="p-5 m-2 bg-amber-50/25 rounded-2xl">
+            <h2 class="text-center text-3xl font-bold">Available Products</h2>
+            <ul id="product-list" class="grid grid-cols-1 gap-1 md:grid-cols-3 lg:grid-cols-4">
+                <!-- HERE PRODUCTS WILL BE RENDERED-->
+            </ul>
+        </div>            
+        <button id="add-product-btn" class="p-3 text-[1rem] text-amber-50 font-bold bg-[#FF5B5B] shadow-2xl rounded-full hover:bg-[#ff7676] hidden">Add Product</button>
+    </div>
+    
+</body>
+</html>

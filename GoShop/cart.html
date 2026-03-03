@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart Page</title>
+    <link rel="stylesheet" href="output.css">
+    <script src="cartScript.js"></script>
+</head>
+<body class="h-full flex flex-col font-[lucida-console bg-[#f0ffc3] text-white">
+    <div class="p-2 h-15 w-full fixed flex bg-white/50">
+        <a href="index.html" id="home-btn" class="p-2 text-xl text-amber-50 font-bold bg-[#FF5B5B] shadow-2xl rounded-full hover:bg-[#ff7676]">Home</a>
+    </div>
+    <div id="cart-container" class="m-2 p-2 my-18 h-fit flex flex-col lg:grid lg:grid-cols-4 gap-3 shadow-2xl rounded-2xl bg-[#9ccfff]">
+        <h2 class="text-3xl text-center font-bold col-span-4">Your Cart</h2>
+        <div id="cart-items" class="p-3 h-fit min-h-30 w-full col-span-2 bg-white/25 rounded-2xl">
+            <table id="cart-items-table" class="w-full border-separate border-spacing-y-3 text-center">
+                <tr class="p-2">
+                    <th class="p-2">Product Details</th>
+                    <th class="p-2">Quatity</th>
+                    <th class="p-2">Price</th>
+                    <th class="p-2">Total</th>
+                    <th class="p-2"></th>
+                </tr>
+                <!-- HERE CART ITEMS WILL BE RENDERED -->
+            </table>
+        </div>
+        <div id="empty-div" class="w-full">
+        </div>
+        <div id="checkout-container" class="p-3 h-fit w-full bg-white/25 rounded-2xl">
+            <h2 class="text-3xl font-extrabold">BILL SUMMARY</h2>
+            <hr>
+            <table id="checkout-table" class="w-full">
+                <tr>
+                    <td class="font-bold">Sub-Total</td>
+                    <td class="text-right" id="checkout-subtotal">$0</td>
+                </tr>
+                <tr>
+                    <td class="font-bold">Delivery</td>
+                    <td class="text-right" id="checkout-delivery">$0</td>
+                </tr>
+                <tr>
+                    <td class="font-extrabold text-xl text-black">TOTAL</td>
+                    <td class="text-right font-extrabold text-xl text-black" id="checkout-total">$0</td>
+                </tr>
+            </table>
+            <select id="delivery-type" class="bg-[#FF5B5B] text-[0.75rem]">
+                <option value="Standard" class="text-[0.75rem]">Standard Delivery[Free]</option>
+                <option value="Two-Day" class="text-[0.75rem]">Two-Day Delivery</option>
+                <option value="One-Day" class="text-[0.75rem]">One-Day Delivery</option>
+            </select>
+            <button id="checkout-btn" class="p-3 my-3 w-full font-bold block bg-[#FF5B5B] hover:bg-[#fa8888] active:bg-[#fa8888]">Check Out</button>
+        </div>
+    </div>
+    
+</body>
+</html>
